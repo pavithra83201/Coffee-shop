@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Bloom — Artisan Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">
+      <span class="logo-icon">☕</span>
+      <span>Ember & Bloom</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#story">Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#craft">Craft</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a href="#visit" class="nav-cta">Reserve a Table</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-bg">
+      <div class="hero-steam">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="hero-circle hero-circle--1"></div>
+      <div class="hero-circle hero-circle--2"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Est. 2019 · Small Batch · Slow Roasted</p>
+      <h1 class="hero-title reveal">
+        Where every cup<br>
+        <em>blooms</em> with warmth
+      </h1>
+      <p class="hero-sub reveal">
+        Single-origin beans, hand-poured with intention. 
+        A sanctuary for morning rituals and midnight conversations.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#story" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat reveal">
+        <span class="stat-num" data-target="12">0</span>
+        <span class="stat-label">Origin Farms</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="47">0</span>
+        <span class="stat-label">Signature Blends</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="2840">0</span>
+        <span class="stat-label">Cups This Week</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="marquee">
+    <div class="marquee-track">
+      <span>Ethiopian Yirgacheffe</span>
+      <span>·</span>
+      <span>Colombian Supremo</span>
+      <span>·</span>
+      <span>Guatemalan Antigua</span>
+      <span>·</span>
+      <span>Kenyan AA</span>
+      <span>·</span>
+      <span>Sumatra Mandheling</span>
+      <span>·</span>
+      <span>Ethiopian Yirgacheffe</span>
+      <span>·</span>
+      <span>Colombian Supremo</span>
+      <span>·</span>
+      <span>Guatemalan Antigua</span>
+      <span>·</span>
+      <span>Kenyan AA</span>
+      <span>·</span>
+      <span>Sumatra Mandheling</span>
+      <span>·</span>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-visual reveal">
+          <div class="story-image">
+            <div class="story-image-inner">
+              <div class="coffee-ring"></div>
+              <div class="bean-float bean-float--1">🫘</div>
+              <div class="bean-float bean-float--2">🫘</div>
+              <div class="bean-float bean-float--3">🫘</div>
+            </div>
+          </div>
+          <div class="story-badge">
+            <span>Roasted</span>
+            <strong>Fresh Daily</strong>
+          </div>
+        </div>
+        <div class="story-text reveal">
+          <span class="section-label">Our Story</span>
+          <h2>Born from a love of slow mornings & bold flavors</h2>
+          <p>
+            Ember & Bloom began in a tiny garage with a secondhand roaster and a dream: 
+            to serve coffee that tells a story. Every bean we source travels from 
+            family farms across the equatorial belt — hand-picked at peak ripeness, 
+            sun-dried on raised beds, and roasted in small batches right here in our shop.
+          </p>
+          <p>
+            We believe coffee is more than caffeine. It's the pause before the day begins, 
+            the warmth between friends, the quiet moment you didn't know you needed.
+          </p>
+          <blockquote>
+            "We don't rush the roast. We don't rush you."
+            <cite>— Maya Chen, Founder</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="menu-header reveal">
+        <span class="section-label">The Menu</span>
+        <h2>Crafted with care, served with soul</h2>
+        <div class="menu-tabs">
+          <button class="tab active" data-tab="espresso">Espresso Bar</button>
+          <button class="tab" data-tab="pour">Pour Over</button>
+          <button class="tab" data-tab="seasonal">Seasonal</button>
+        </div>
+      </div>
+
+      <div class="menu-panel active" id="espresso">
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Velvet Ember</h3>
+              <span class="price">$5.50</span>
+            </div>
+            <p>Double ristretto, micro-foam oat milk, house vanilla bean syrup, cinnamon dust</p>
+            <span class="menu-tag">Best Seller</span>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Midnight Bloom</h3>
+              <span class="price">$6.00</span>
+            </div>
+            <p>Dark chocolate cold brew, lavender cream, edible gold flake</p>
+            <span class="menu-tag">Signature</span>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Golden Hour Latte</h3>
+              <span class="price">$5.75</span>
+            </div>
+            <p>Single origin espresso, turmeric-infused honey, steamed almond milk</p>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Classic Cortado</h3>
+              <span class="price">$4.50</span>
+            </div>
+            <p>Equal parts espresso and silky steamed milk — pure and perfect</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="pour">
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Ethiopian Sunrise</h3>
+              <span class="price">$6.50</span>
+            </div>
+            <p>Bright blueberry notes, jasmine finish — V60 pour over</p>
+            <span class="menu-tag">Light Roast</span>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Colombian Cloud</h3>
+              <span class="price">$6.00</span>
+            </div>
+            <p>Caramel sweetness, walnut body — Chemex brew</p>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Kenyan Fire</h3>
+              <span class="price">$7.00</span>
+            </div>
+            <p>Blackcurrant acidity, wine-like complexity — Kalita Wave</p>
+            <span class="menu-tag">Limited</span>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>House Blend</h3>
+              <span class="price">$5.00</span>
+            </div>
+            <p>Balanced chocolate & citrus — perfect everyday cup</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="seasonal">
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Maple Ember Mocha</h3>
+              <span class="price">$6.75</span>
+            </div>
+            <p>Vermont maple, 72% dark chocolate, whipped crema</p>
+            <span class="menu-tag">Winter Special</span>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Cardamom Rose Latte</h3>
+              <span class="price">$6.50</span>
+            </div>
+            <p>Persian cardamom, rose water, pistachio crumble</p>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Smoked Salt Caramel</h3>
+              <span class="price">$6.25</span>
+            </div>
+            <p>House caramel, Maldon salt, mesquite-smoked beans</p>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card-top">
+              <h3>Affogato Bloom</h3>
+              <span class="price">$7.50</span>
+            </div>
+            <p>Vanilla bean gelato drowned in fresh espresso shot</p>
+            <span class="menu-tag">Dessert</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="craft" id="craft">
+    <div class="container">
+      <span class="section-label reveal">The Craft</span>
+      <h2 class="craft-title reveal">From bean to bloom in four sacred steps</h2>
+      <div class="craft-steps">
+        <div class="craft-step reveal">
+          <div class="step-num">01</div>
+          <div class="step-icon">🌍</div>
+          <h3>Source</h3>
+          <p>Direct trade relationships with 12 farms across 6 countries. Fair wages, sustainable practices.</p>
+        </div>
+        <div class="craft-step reveal">
+          <div class="step-num">02</div>
+          <div class="step-icon">🔥</div>
+          <h3>Roast</h3>
+          <p>Small-batch roasting in our Probat P12. Each origin gets its own custom profile.</p>
+        </div>
+        <div class="craft-step reveal">
+          <div class="step-num">03</div>
+          <div class="step-icon">⚖️</div>
+          <h3>Grind</h3>
+          <p>Ground to order on Mahlkönig EK43. Precision extraction, every single time.</p>
+        </div>
+        <div class="craft-step reveal">
+          <div class="step-num">04</div>
+          <div class="step-icon">✨</div>
+          <h3>Bloom</h3>
+          <p>The 30-second bloom — where CO₂ escapes and flavors awaken. Magic in a cup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonial-slider reveal">
+        <div class="testimonial active">
+          <p>"This isn't just coffee — it's an experience. The Velvet Ember changed my mornings forever."</p>
+          <cite>— Sarah K., Regular since 2020</cite>
+        </div>
+        <div class="testimonial">
+          <p>"The pour-over bar is a masterclass. Watching them brew is almost as good as drinking it."</p>
+          <cite>— James M., Coffee Enthusiast</cite>
+        </div>
+        <div class="testimonial">
+          <p>"My favorite third place. Warm lighting, incredible pastries, and baristas who remember your name."</p>
+          <cite>— Elena R., Neighborhood Local</cite>
+        </div>
+        <div class="testimonial-dots">
+          <button class="dot active" data-slide="0" aria-label="Testimonial 1"></button>
+          <button class="dot" data-slide="1" aria-label="Testimonial 2"></button>
+          <button class="dot" data-slide="2" aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="container">
+      <div class="visit-grid">
+        <div class="visit-info reveal">
+          <span class="section-label">Visit Us</span>
+          <h2>Find your moment of bloom</h2>
+          <div class="visit-details">
+            <div class="visit-item">
+              <span class="visit-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <p>42 Roastery Lane, Arts District<br>Portland, OR 97209</p>
+              </div>
+            </div>
+            <div class="visit-item">
+              <span class="visit-icon">🕐</span>
+              <div>
+                <strong>Hours</strong>
+                <p>Mon–Fri: 6:30 AM – 8:00 PM<br>Sat–Sun: 7:00 AM – 9:00 PM</p>
+              </div>
+            </div>
+            <div class="visit-item">
+              <span class="visit-icon">📞</span>
+              <div>
+                <strong>Contact</strong>
+                <p>(503) 555-0192<br>hello@emberandbloom.coffee</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="visit-form reveal" id="reserveForm">
+          <h3>Reserve a Table</h3>
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+          </div>
+          <div class="form-row">
+            <input type="date" required>
+            <select required>
+              <option value="" disabled selected>Party Size</option>
+              <option>1–2 guests</option>
+              <option>3–4 guests</option>
+              <option>5–6 guests</option>
+              <option>7+ guests</option>
+            </select>
+          </div>
+          <textarea placeholder="Special requests (optional)" rows="3"></textarea>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">☕</span>
+        <span>Ember & Bloom</span>
+        <p>Artisan coffee, roasted with love.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#story">Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#craft">Craft</a>
+        <a href="#visit">Visit</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">X</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ember & Bloom Coffee House. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
